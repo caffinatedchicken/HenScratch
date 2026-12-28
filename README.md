@@ -25,6 +25,19 @@ En sigilmaskine med en høne. Skriv en sætning, få et tegn, ingen kan læse. /
 
 Direct link: `#servitor`
 
+## BAWiki
+*Knowledge from the coop.* A searchable library for signs and servitors, in Danish and English.
+
+- **14 purposes**, each with a sentence for a sign, a job for a servitor, a form and a planet
+- **24 accounts**, from Goflowolfog the skateboarding traffic cat to the sigil that got its maker home on Sunday, at 1:15 on Monday. Filter for the ones that did not go as planned.
+- **Sign or servitor?**, a deeper section on where Spare, Carroll, Hine and others disagree, and mistakes, limits and ethics
+- **Use as template** sends a purpose or account to the right workshop
+- **Every account is labelled** published, anecdote or tradition, with author and year. Our own suggestions are marked Hen Scratch.
+
+Accounts are retold in our own words. Nobody measured, and we know of no reliable evidence that any of it affects the world outside the person doing it. Works we read only in part, or not at all, are listed as such.
+
+Direct link: `#bawiki`
+
 ## The timing
 - **27 wishes, searchable.** Pick several and get a primary and a secondary planet, with the reason for each
 - **Best traditional timing** for making, charging and releasing, from your own sunrise, sunset and moon phase. Save it as a calendar file that only says "sign".

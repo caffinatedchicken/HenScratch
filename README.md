@@ -17,7 +17,7 @@ En sigilmaskine med en høne. Skriv en sætning, få et tegn, ingen kan læse. /
 - **The coop** keeps your signs in your browser, never the sentence behind them
 
 ## The timing
-- **26 wishes, searchable.** Pick several and get a primary and a secondary planet, with the reason for each
+- **27 wishes, searchable.** Pick several and get a primary and a secondary planet, with the reason for each
 - **Best traditional timing** for making, charging and releasing, from your own sunrise, sunset and moon phase. Save it as a calendar file that only says "sign".
 - **Use it now**, with or without planets, the chaos magic way
 - **Planet library:** day, hours, colours, incense and square for all seven

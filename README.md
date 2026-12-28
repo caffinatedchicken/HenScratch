@@ -17,8 +17,8 @@ En sigilmaskine med en høne. Skriv en sætning, få et tegn, ingen kan læse. /
 - **The coop** keeps your signs in your browser, never the sentence behind them
 
 ## The servitor workshop
-- **Three levels:** simple (five fields, ten minutes), medium (planet, shape, hours, pay, limit) and complex (skills, a team, growth, a stop word)
-- **Nine examples** to start from, from Wherezit, who finds things, to the Head Hen, who has six chicks
+- **Four levels:** simple (five fields, ten minutes), medium (planet, shape, hours, pay, limit) complex (skills, a team, growth, a stop word) and living (room to change, a talk now and then, a place afterwards)
+- **Twelve examples** to start from, from Wherezit, who finds things, to the Head Hen, who has six chicks
 - **With a job or one that stays:** Mercury for the busy ones, Saturn for companions
 - **The hen inspects your build** and complains about vague jobs and missing end dates
 - **A printable card** (A6) with sign, name and terms, and a flock where you tie knots for work done
@@ -41,7 +41,7 @@ Every claim is marked with where it comes from.
 |---|---|
 | **Mathers** | *The Key of Solomon the King*, 1888, [book I, chapter 2](https://archive.sacred-texts.com/grim/kos/kos07.htm) and the [table of days](https://archive.sacred-texts.com/grim/kos/kos05.htm) |
 | **Agrippa** | *Occult Philosophy*, 1533: incense [I, 44](https://www.esotericarchives.com/agrippa/agripp1b.htm), colours [I, 49](https://www.esotericarchives.com/agrippa/agripp1c.htm), squares II, 22 |
-| **Chaos magic** | Phil Hine, [*Aspects of Evocation*](https://archive.org/download/andrew.chumbleyazoetia/Phil%20Hine%20-%20Aspects%20of%20Evocation.pdf), for servitors. Austin Osman Spare (1913), Peter Carroll and Hine's other work for sigils. The sigil part is summarised from general knowledge, not checked page by page. |
+| **Chaos magic** | Phil Hine, [*Aspects of Evocation*](https://archive.org/download/andrew.chumbleyazoetia/Phil%20Hine%20-%20Aspects%20of%20Evocation.pdf), for servitors. Hassan Mirakhor, [*The Living Servitor*](https://www.chaosmatrix.org/library/chaos/texts/frank.html) (1996), for the living level. Marik, *Sigils, Servitors and Godforms*; Fireclown on the Z(Cluster) list; Fra. Negentrophy, *Servitor Creation*; Fenwick Rysen, *Don't Blame Me, Blame My Servitor*. Retold, not copied. Austin Osman Spare (1913), Peter Carroll and Hine's other work for sigils. The sigil part is summarised from general knowledge, not checked page by page. |
 | **Hen Scratch** | Our own suggestions |
 
 *Charging* and *releasing* a sigil are modern terms. Placing them on either side of the full or new moon is the hen's idea. Agrippa used Hebrew letter values; numbering the Latin alphabet from 1 is a modern shortcut. All seven squares are tested to be magic, in the mathematical sense. The other sense is up to you.
